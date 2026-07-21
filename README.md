@@ -23,10 +23,12 @@ Your digital life, organized. Automatically sort, find duplicates, and manage fi
 
 ## 📥 Download & Install
 
-### Option 1: Download Pre-built Executable
-1. Click the **Releases** tab above or go to [Releases](https://github.com/yourusername/organizepro/releases)
-2. Download the latest `OrganizePro.exe` (Windows) or `OrganizePro.app` (macOS)
-3. Run the installer or double-click the executable to start
+### Option 1: Direct Download (Recommended)
+1. Go to the **Releases** section above or [click here](https://github.com/yourusername/organizepro/releases)
+2. Download **`OrganizePro.exe`** (Windows) 
+3. Double-click the file to run - no installation required! 🎉
+
+> ⚠️ **Note:** Windows may show a security warning. Click "More info" then "Run anyway" - OrganizePro is safe and open-source.
 
 ### Option 2: Run from Source
 
